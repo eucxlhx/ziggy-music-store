@@ -1,10 +1,3 @@
--- ============================================================
--- Ziggy Music Store - loja de instrumentos musicais
--- Script do banco de dados (MySQL / MariaDB)
--- Rodar no phpMyAdmin (aba SQL) ou pelo terminal:
---   mysql -u root < ziggy.sql
--- ============================================================
-
 SET NAMES utf8mb4;
 
 CREATE DATABASE ziggy
@@ -13,9 +6,8 @@ CREATE DATABASE ziggy
 
 USE ziggy;
 
--- ----------------------------
--- usuarios (quem acessa o painel admin)
--- ----------------------------
+-- usuarios (da pra ver lá dentro tbm)
+
 CREATE TABLE usuarios (
     id         INT AUTO_INCREMENT PRIMARY KEY,
     nome       VARCHAR(100) NOT NULL,
@@ -93,7 +85,7 @@ CREATE TABLE pedidos (
 ) ENGINE=InnoDB;
 
 -- ----------------------------
--- itens_pedido (ligação N:N entre pedidos e produtos)
+-- itens pedido (ligação N:N entre pedidos e produtos)
 -- ----------------------------
 CREATE TABLE itens_pedido (
     id             INT AUTO_INCREMENT PRIMARY KEY,
@@ -105,10 +97,7 @@ CREATE TABLE itens_pedido (
     CONSTRAINT fk_item_produto FOREIGN KEY (produto_id) REFERENCES produtos(id)
 ) ENGINE=InnoDB;
 
-
--- ============================================================
--- DADOS INICIAIS PARA TESTE
--- ============================================================
+-- dados pra teste:
 
 -- senhas: admin123 (admin) e func123 (funcionario)
 INSERT INTO usuarios (nome, email, senha, nivel) VALUES

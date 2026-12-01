@@ -1,0 +1,116 @@
+classDiagram
+    direction TB
+
+    class Conexao {
+        -PDO pdo
+        +getConexao() PDO
+    }
+    class Model {
+        <<abstract>>
+        #PDO db
+        +construct()
+    }
+    class Usuario {
+        +int id
+        +string nome
+        +string email
+        +string senha
+        +string nivel
+        +listar() array
+        +buscarPorId(id) array
+        +cadastrar() bool
+        +editar() bool
+        +excluir() bool
+        +autenticar(email, senha) array
+        +emailExiste(email) bool
+    }
+    class Cliente {
+        +int id
+        +string nome
+        +string email
+        +string telefone
+        +string cidade
+        +string senha
+        +listar() array
+        +buscarPorId(id) array
+        +cadastrar() bool
+        +editar() bool
+        +excluir() bool
+        +autenticar(email, senha) array
+        +temPedidos(id) bool
+    }
+    class Categoria {
+        +int id
+        +string nome
+        +string descricao
+        +listar() array
+        +buscarPorId(id) array
+        +cadastrar() bool
+        +editar() bool
+        +excluir() bool
+        +temProdutos(id) bool
+    }
+    class Fornecedor {
+        +int id
+        +string nome
+        +string cnpj
+        +string telefone
+        +string email
+        +string cidade
+        +listar() array
+        +buscarPorId(id) array
+        +cadastrar() bool
+        +editar() bool
+        +excluir() bool
+    }
+    class Produto {
+        +int id
+        +int categoria_id
+        +int fornecedor_id
+        +string nome
+        +string marca
+        +string descricao
+        +float preco
+        +int estoque
+        +string imagem
+        +int destaque
+        +listar(busca, categoria) array
+        +listarDestaques() array
+        +buscarPorId(id) array
+        +cadastrar() bool
+        +editar() bool
+        +excluir() bool
+        +baixarEstoque(id, qtd)
+        +devolverEstoque(id, qtd)
+        +estoqueBaixo() array
+    }
+    class Pedido {
+        +int id
+        +int cliente_id
+        +string status
+        +string observacao
+        +array itens
+        +listar(status) array
+        +buscarPorId(id) array
+        +buscarItens(id) array
+        +cadastrar() int
+        +editar() bool
+        +excluir() bool
+        +totalVendido() float
+        +vendasPorMes() array
+    }
+
+    Model <|-- Usuario
+    Model <|-- Cliente
+    Model <|-- Categoria
+    Model <|-- Fornecedor
+    Model <|-- Produto
+    Model <|-- Pedido
+    Model ..> Conexao : usa
+
+    Categoria "1" <-- "0..*" Produto : pertence
+    Fornecedor "0..1" <-- "0..*" Produto : fornece
+    Cliente "1" <-- "0..*" Pedido : faz
+    Pedido "0..*" --> "1..*" Produto : itens_pedido
+    Model <|-- Anuncio
+    Cliente "1" <-- "0..*" Anuncio : publica

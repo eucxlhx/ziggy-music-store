@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- palheta -->
+  <path d="M32 4 C50 4 60 12 58 24 C56 38 42 54 32 60 C22 54 8 38 6 24 C4 12 14 4 32 4 Z" fill="#f0a35e"/>
+  <circle cx="32" cy="27" r="11" fill="none" stroke="#3a2a20" stroke-width="3"/>
+  <circle cx="32" cy="27" r="4" fill="#3a2a20"/>
+</svg>

@@ -1,0 +1,564 @@
+/* Casa do Acorde - estilo da loja (parte publica) */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    color: #2b2420;
+    background: #f5f1ea;
+}
+
+a {
+    color: #a0521d;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ---------- topo ---------- */
+
+.faixa-topo {
+    background: #a0521d;
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+    padding: 6px;
+}
+
+.cabecalho {
+    background: #3a2a20;
+    color: #fff;
+    padding: 14px 0;
+}
+
+.cabecalho-linha {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+.logo img {
+    width: 38px;
+}
+
+.logo b {
+    color: #f0a35e;
+}
+
+.busca {
+    flex: 1;
+    display: flex;
+    min-width: 250px;
+}
+
+.busca input {
+    flex: 1;
+    padding: 9px 10px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 14px;
+}
+
+.busca button {
+    border: none;
+    background: #f0a35e;
+    color: #3a2a20;
+    font-weight: bold;
+    padding: 0 16px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.menu-usuario {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.menu-usuario a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu-usuario a:hover {
+    text-decoration: underline;
+}
+
+.link-carrinho {
+    background: #5a4434;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.qtd-carrinho {
+    background: #f0a35e;
+    color: #3a2a20;
+    border-radius: 10px;
+    padding: 0 7px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.conteudo {
+    padding-top: 20px;
+    padding-bottom: 40px;
+    min-height: 60vh;
+}
+
+/* ---------- banner ---------- */
+
+.banner {
+    background: #e9dcc8 url("../img/banner.svg") no-repeat right center;
+    background-size: contain;
+    border-radius: 6px;
+    padding: 40px 35px;
+    margin-bottom: 25px;
+}
+
+.banner h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    color: #3a2a20;
+}
+
+.banner p {
+    max-width: 480px;
+    margin: 0 0 18px;
+}
+
+/* ---------- botoes e alertas ---------- */
+
+.botao {
+    display: inline-block;
+    background: #a0521d;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: #84420f;
+}
+
+.botao-claro {
+    background: #ddd;
+    color: #333;
+}
+
+.botao-claro:hover {
+    background: #ccc;
+}
+
+.alerta {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.alerta-ok {
+    background: #dff0d8;
+    color: #2f5d1f;
+    border: 1px solid #c3e2b5;
+}
+
+.alerta-erro {
+    background: #f8dddd;
+    color: #8a1f1f;
+    border: 1px solid #efc1c1;
+}
+
+/* ---------- home ---------- */
+
+.com-lateral {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 25px;
+}
+
+.lateral h3 {
+    margin-top: 0;
+    font-size: 16px;
+    border-bottom: 2px solid #a0521d;
+    padding-bottom: 5px;
+}
+
+.lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lateral li a {
+    display: block;
+    padding: 6px 4px;
+    color: #2b2420;
+    text-decoration: none;
+}
+
+.lateral li a:hover,
+.lateral li a.sel {
+    color: #a0521d;
+    font-weight: bold;
+}
+
+.lateral small {
+    color: #888;
+    font-weight: normal;
+}
+
+.titulo-secao {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.titulo-secao small {
+    font-size: 14px;
+    color: #888;
+    font-weight: normal;
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.card-produto {
+    background: #fff;
+    border: 1px solid #e2d8ca;
+    border-radius: 6px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-produto img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    background: #faf7f2;
+    margin-bottom: 8px;
+}
+
+.card-categoria {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+}
+
+.card-nome {
+    color: #2b2420;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 3px 0;
+}
+
+.card-nome:hover {
+    color: #a0521d;
+}
+
+.card-marca {
+    font-size: 13px;
+    color: #777;
+}
+
+.card-preco {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a0521d;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.parcela {
+    color: #666;
+    font-size: 13px;
+}
+
+.esgotado {
+    color: #b02a2a;
+    font-weight: bold;
+}
+
+.disponivel {
+    color: #2f7a2f;
+    font-weight: bold;
+}
+
+.vazio {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* ---------- detalhe do produto ---------- */
+
+.trilha {
+    font-size: 13px;
+    color: #777;
+}
+
+.detalhe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #e2d8ca;
+}
+
+.detalhe-foto img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+}
+
+.detalhe-info h2 {
+    margin-top: 0;
+}
+
+.detalhe-marca {
+    color: #777;
+    font-size: 14px;
+}
+
+.detalhe-preco {
+    font-size: 32px;
+    color: #a0521d;
+    font-weight: bold;
+}
+
+.form-comprar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 15px 0 25px;
+}
+
+.form-comprar input {
+    width: 65px;
+    padding: 8px;
+}
+
+/* ---------- formularios (login / cadastro) ---------- */
+
+.caixa-form {
+    max-width: 420px;
+    margin: 10px auto;
+    background: #fff;
+    border: 1px solid #e2d8ca;
+    border-radius: 6px;
+    padding: 25px 30px;
+}
+
+.caixa-form h2 {
+    margin: 0;
+}
+
+.sub {
+    color: #777;
+    margin-top: 4px;
+}
+
+.caixa-form label,
+.resumo label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.caixa-form input,
+.resumo input {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.caixa-form .botao {
+    width: 100%;
+}
+
+input.invalido {
+    border-color: #c0392b !important;
+    background: #fff6f6;
+}
+
+.msg-campo {
+    color: #c0392b;
+    font-size: 12px;
+}
+
+/* ---------- carrinho ---------- */
+
+.tabela-carrinho {
+    width: 100%;
+    background: #fff;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+.tabela-carrinho th,
+.tabela-carrinho td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.tabela-carrinho th {
+    background: #3a2a20;
+    color: #fff;
+    font-weight: normal;
+}
+
+.col-foto img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.campo-qtd {
+    width: 60px;
+    padding: 5px;
+}
+
+.link-remover {
+    color: #b02a2a;
+    font-size: 13px;
+}
+
+.resumo {
+    background: #fff;
+    border: 1px solid #e2d8ca;
+    padding: 20px;
+    margin-top: 20px;
+    max-width: 420px;
+    margin-left: auto;
+    border-radius: 6px;
+}
+
+.resumo p:first-child {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+/* ---------- meus pedidos ---------- */
+
+.pedido-cliente {
+    background: #fff;
+    border: 1px solid #e2d8ca;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+}
+
+.pedido-cliente-topo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pedido-cliente ul {
+    margin: 10px 0 5px;
+    color: #555;
+}
+
+.status {
+    padding: 2px 9px;
+    border-radius: 10px;
+    font-size: 12px;
+    background: #eee;
+}
+
+.status-pendente { background: #fdf0c4; color: #7a5a00; }
+.status-pago { background: #d7e9fb; color: #1d4f80; }
+.status-enviado { background: #e5dcf5; color: #4b2d83; }
+.status-entregue { background: #d9f0d4; color: #2c6420; }
+.status-cancelado { background: #f3d5d5; color: #8a1f1f; }
+
+/* ---------- rodape ---------- */
+
+.rodape {
+    background: #3a2a20;
+    color: #d8cbbd;
+    padding: 30px 0 10px;
+    font-size: 14px;
+}
+
+.rodape-colunas {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.rodape h4 {
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.copy {
+    text-align: center;
+    font-size: 12px;
+    color: #9a8a7a;
+    margin-top: 25px;
+}
+
+/* ---------- celular ---------- */
+
+@media (max-width: 760px) {
+    .com-lateral,
+    .detalhe {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        background-image: none;
+        padding: 25px 20px;
+    }
+
+    .tabela-carrinho .col-foto {
+        display: none;
+    }
+}
+
+:root{--ink:#211921;--cream:#fff2ce;--red:#c83226}
+body{background:#f7efd9;color:var(--ink);font-family:'Trebuchet MS',Arial,sans-serif}
+.cabecalho,.rodape{background:var(--ink)}.logo{display:flex;align-items:center;gap:8px;color:var(--cream)}.logo strong{font:bold italic 40px Georgia;letter-spacing:-3px}.logo small{width:42px;font:bold 10px monospace;letter-spacing:2px}.conteudo{padding-top:0}.conteudo>h1,.conteudo>h2{padding-top:30px}
+.poster,.spot,.used{width:100vw;margin-left:calc(50% - 50vw)}.poster{position:relative;isolation:isolate;background:#d22e1c;color:var(--cream);overflow:hidden;border-bottom:12px solid #fbb84e;background-image:radial-gradient(circle at var(--x,20%) 35%,#ec4924,transparent 65%)}.poster:after{content:'';position:absolute;inset:0 0 0 43%;background:url(../img/bowie.webp) center right 12% / auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 16%);z-index:-1}.poster-copy{min-height:calc(100svh - 75px);padding:5vh max(5vw,24px);display:flex;align-items:start;justify-content:center;flex-direction:column}.imprint,.spot small{font:bold 12px monospace;letter-spacing:.3em}.poster h1{margin:.15em 0 .08em;font:900 clamp(82px,10.2vw,165px)/.75 Georgia;letter-spacing:-.085em;text-shadow:3px 3px #ac2522,5px 5px #ffb957}.poster h1 i{padding-left:.23em}.poster p{font:italic clamp(18px,2vw,30px)/1.2 Georgia}.botao,.busca button{background:var(--ink);color:var(--cream);border-radius:0;font-weight:bold}.poster .botao{box-shadow:4px 4px #f3ad48}.tracks{display:grid;grid-template-columns:repeat(2,1fr);margin-top:26px;gap:6px 24px}.tracks a{color:inherit;text-decoration:none;border-bottom:1px solid #ffffff66;padding:4px}.tracks b{font:12px monospace}.spot{min-height:90svh;background:#221c28;color:var(--cream);display:grid;place-items:center;padding:6vw}.spot>div{width:min(100%,1000px)}.spot h2,.kits h2,.used h1{font:bold italic clamp(42px,6vw,98px)/.95 Georgia;letter-spacing:-.065em;margin:15px 0 30px}.slide:not([hidden]){display:flex;align-items:center;gap:5vw}.slide img{width:45%;height:45vh;object-fit:contain;background:white}.slide h3{font:italic clamp(24px,4vw,64px)/1 Georgia}.spot button,.kit button{margin-top:15px}.spot button,select{padding:8px}.spot .botao{background:#f9be56;color:var(--ink)}.kits{margin:50px 0;padding:5vw;background:#f0bb58;border:2px solid var(--ink);box-shadow:8px 8px var(--ink)}.kit label,.listing label{display:block;padding:12px 0;border-bottom:1px solid #21192155}.kit label b{float:right}.listing{max-width:560px;margin:0 auto 45px}.listing input:not([type=hidden]),.listing textarea,.listing select{width:100%;padding:10px}.used{background:linear-gradient(90deg,#211921 5%,#211921aa 70%),url(../img/collage.webp) center/cover;color:var(--cream);padding:6vw;margin-bottom:30px}.used .botao{background:var(--cream);color:var(--ink)}.card-produto{position:relative;background:#fff9e8;border-radius:0;border:1px solid #21192155}.card-produto>a:first-child{display:block;position:relative;isolation:isolate}.card-produto>a:first-child:before{content:'';position:absolute;inset:3%;background:radial-gradient(circle,#cf4c35 0 15%,transparent 16%),repeating-radial-gradient(#201e21 0 2px,#343039 3px 4px);border-radius:50%;z-index:-1;transition:transform .5s}.card-produto:hover>a:first-child:before,.card-produto:focus-within>a:first-child:before{transform:translateX(18%) rotate(90deg)}.card-produto:hover>a:first-child img{transform:translateX(-5%)}.card-produto img{transition:transform .4s}.pedido-cliente{border:2px dashed #853c36;background:#ffe3a7;padding:20px}.pedido-cliente:before{content:'ZIGGY MUSIC STORE   /   INGRESSO';font: bold 13px monospace;letter-spacing:3px}.titulo-secao{font:bold italic 34px Georgia}.listing button{margin-top:16px}
+@media(max-width:700px){.poster-copy{min-height:68svh;padding:30px 16px}.poster:after{left:36%;background-position:center right 5%;background-size:contain}.poster h1{font-size:19vw}.poster p{font-size:16px}.tracks{gap:3px 8px;font-size:12px;max-width:53%}.cabecalho-linha{flex-wrap:wrap}.menu-usuario{flex-wrap:wrap}.slide:not([hidden]){display:block}.slide img{width:100%;height:30vh}.kit label b{float:none;display:block;margin-left:22px}.spot{min-height:80svh}}
+@media(prefers-reduced-motion:reduce){*,*:before{transition:none!important;scroll-behavior:auto!important}}
+.selo{align-self:flex-start;border:1px solid #a32624;color:#a32624;font:italic bold 12px Georgia;padding:3px 7px;transform:rotate(-3deg)}.tabela-carrinho{background:#fff8dd;border-top:6px solid #272127}.poster:before{content:'';position:absolute;right:3%;top:7%;width:38px;height:85px;background:linear-gradient(105deg,#edb954 45%,#447d96 46%);clip-path:polygon(62% 0,100% 0,61% 44%,88% 44%,0 100%,38% 54%,13% 54%);z-index:1}.card-produto>a:first-child img{aspect-ratio:1;height:auto}
+.poster:after{inset:0 0 0 auto;width:min(58vw,calc((100svh - 75px)*.67));background-position:center;background-size:100% 100%;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 96%,transparent)}.poster{background-color:#ce291a;background-image:radial-gradient(ellipse at var(--x,25%) 35%,#f04b29,transparent 70%)}.imprint:before{content:'';display:inline-block;vertical-align:middle;width:40px;height:12px;background:repeating-linear-gradient(115deg,#ffd285 0 5px,#ec7627 5px 10px,#273c56 10px 15px);margin-right:10px}.poster{border-image:linear-gradient(90deg,#f7c66d 0 34%,#ec742c 34% 57%,#9b2445 57% 78%,#3d5465 78%) 1}
+@media(max-width:700px){.poster:after{inset:0 0 0 auto;width:52%;background-size:contain;background-position:center right}.poster-copy{position:relative;z-index:1}.poster p{max-width:48%;font-size:16px}.tracks{max-width:50%;gap:3px 5px}.tracks a{font-size:11px}.poster-copy>.botao{padding:9px 10px}.slide img{height:32vh}}

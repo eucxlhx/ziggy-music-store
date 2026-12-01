@@ -1,0 +1,75 @@
+erDiagram
+    usuarios {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha
+        enum nivel
+        timestamp created_at
+    }
+    clientes {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar telefone
+        varchar cidade
+        varchar senha
+        timestamp created_at
+    }
+    categorias {
+        int id PK
+        varchar nome UK
+        varchar descricao
+    }
+    fornecedores {
+        int id PK
+        varchar nome
+        varchar cnpj UK
+        varchar telefone
+        varchar email
+        varchar cidade
+    }
+    produtos {
+        int id PK
+        int categoria_id FK
+        int fornecedor_id FK
+        varchar nome
+        varchar marca
+        text descricao
+        decimal preco
+        int estoque
+        varchar imagem
+        tinyint destaque
+    }
+    pedidos {
+        int id PK
+        int cliente_id FK
+        datetime data_pedido
+        enum status
+        decimal total
+        varchar observacao
+    }
+    itens_pedido {
+        int id PK
+        int pedido_id FK
+        int produto_id FK
+        int quantidade
+        decimal preco_unitario
+    }
+
+    categorias ||--o{ produtos : "tem"
+    fornecedores |o--o{ produtos : "fornece"
+    clientes ||--o{ pedidos : "faz"
+    pedidos ||--|{ itens_pedido : "contem"
+    produtos ||--o{ itens_pedido : "aparece em"
+    clientes ||--o{ anuncios : publica
+    anuncios {
+        int id PK
+        int cliente_id FK
+        varchar nome
+        decimal preco
+        varchar estado
+        text historia
+        varchar imagem
+        enum status
+    }

@@ -1,0 +1,12 @@
+# ignora novos uploads e mantém as imagens da loja
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+!/public/uploads/press-*.webp
+!/public/uploads/prod_6b08f*.jpeg
+
+# arquivos locais do editor e do sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
